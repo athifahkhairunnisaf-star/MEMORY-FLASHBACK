@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>X.1 T1TANS — Memory Flashback</title>
+
+  <link rel="stylesheet" href="style.css"/>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;700&display=swap" rel="stylesheet">
+
+  <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+</head>
+<body>
+
+<div class="overlay"></div>
+<div class="particles"></div>
+
+<!-- HERO -->
+<section class="hero">
+  <img src="images/logo.png" class="logo"/>
+
+  <h1>X.1 T1TANS</h1>
+  <h2>MEMORY FLASHBACK</h2>
+
+  <p class="motto">
+    💥 “we rise, we lead, we are T1tans”
+  </p>
+
+  <div class="info">
+    <p>👩🏻‍🏫 Wali Kelas: Dra. Ratna Sari Dewi</p>
+    <p>🏫 a space by @jubel_update</p>
+  </div>
+
+  <a href="#upload" class="btn">ENTER MEMORIES</a>
+</section>
+
+<!-- UPLOAD -->
+<section class="upload-section" id="upload">
+
+  <div class="glass-card">
+
+    <h2>Upload Memory</h2>
+
+    <input type="text" id="username" placeholder="Your Name">
+
+    <textarea id="caption" placeholder="Write your memory..."></textarea>
+
+    <input type="file" id="imageInput">
+
+    <button onclick="uploadMemory()">Upload Memory</button>
+
+  </div>
+
+</section>
+
+<!-- GALLERY -->
+<section class="gallery-section">
+
+  <h2 class="title">Memory Wall</h2>
+
+  <div id="gallery" class="gallery"></div>
+
+</section>
+
+<!-- TIMELINE -->
+<section class="timeline-section">
+
+  <h2 class="title">Class Story Timeline</h2>
+
+  <div class="timeline">
+
+    <div class="timeline-card">
+      <h3>MPLS Era</h3>
+      <p>The beginning of our journey together.</p>
+    </div>
+
+    <div class="timeline-card">
+      <h3>First Day</h3>
+      <p>The awkward but unforgettable moment.</p>
+    </div>
+
+    <div class="timeline-card">
+      <h3>Random Chaos</h3>
+      <p>Laughing until we forgot the homework.</p>
+    </div>
+
+    <div class="timeline-card">
+      <h3>Best Memories</h3>
+      <p>The memories we never want to lose.</p>
+    </div>
+
+  </div>
+
+</section>
+
+<!-- WALAS -->
+<section class="walas-section">
+
+  <div class="walas-card">
+
+    <img src="images/walas.jpg" class="walas-img">
+
+    <div class="walas-text">
+      <h2>👩🏻‍🏫 Dra. Ratna Sari Dewi</h2>
+
+      <p>
+        “Behind every great class,
+        there is an unforgettable teacher.”
+      </p>
+    </div>
+
+  </div>
+
+</section>
+
+<!-- MUSIC PLAYER -->
+<div class="music-player">
+
+  <img src="https://cdn-icons-png.flaticon.com/512/727/727245.png" class="vinyl">
+
+  <audio id="audio" loop>
+    <source src="music/nostalgia.mp3" type="audio/mp3">
+  </audio>
+
+  <button id="playBtn">▶</button>
+
+</div>
+
+<!-- LIGHTBOX -->
+<div id="lightbox" class="lightbox">
+  <span onclick="closeLightbox()">×</span>
+  <img id="lightboxImg">
+</div>
+
+<script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+
+<script src="firebase.js"></script>
+
+<script src="script.js"></script>
+
+</body>
+</html>

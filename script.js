@@ -1,4 +1,3 @@
-<<<<<<< HEAD
 const gallery = document.getElementById("gallery")
 
 async function uploadMemory(){
@@ -139,12 +138,11 @@ playBtn.onclick = () => {
   }else{
     audio.pause()
     playBtn.innerHTML="▶"
-  }
-
-=======
-const gallery = document.getElementById("gallery")
+  }const gallery = document.getElementById("gallery")
+}
 
 async function uploadMemory(){
+}
 
   const username =
   document.getElementById("username").value
@@ -203,7 +201,7 @@ db.storage
   }
 
   alert("Memory Uploaded!")
-}
+
 
 async function loadMemories(){
 
@@ -284,5 +282,4 @@ playBtn.onclick = () => {
     playBtn.innerHTML="▶"
   }
 
->>>>>>> 278eef32ceb13ba923e8fd333236df8ec6ffc85b
 }
